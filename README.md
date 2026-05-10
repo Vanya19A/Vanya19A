@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Vanya Agrawal.
 
-<!--
-**Vanya19A/Vanya19A** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+I am a second-year Computer Science student interested in web development, AI/ML and emerging technologies. I enjoy learning through projects, open source, hackathons, and collaborative problem solving.
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Java
+- C
+- C++
+- HTML
+- CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Exploring
+- AI/ML
+- Web Development
+- Open Source Contribution
+
+## Experience
+- Collaborative Projects
+- Hackathons
+- Problem Solving
+
+## Goals
+To improve my development skills and grow through continuous learning.
+
+✨ Learning, building, and growing every day.
