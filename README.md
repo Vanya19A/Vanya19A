@@ -1,7 +1,9 @@
 # Hi, I'm Vanya Agrawal.
 
 ## About Me
-I am a second-year Computer Science student interested in web development, AI/ML and emerging technologies. I enjoy learning through projects, open source, hackathons, and collaborative problem solving.
+- Second-year CSE student interested in Web Development, AI/ML, and problem-solving  
+- Familiar with Python, Java, C, C++, HTML and CSS  
+- Exploring open source, projects, and collaborative development
 
 ## Skills
 - Python
@@ -22,6 +24,6 @@ I am a second-year Computer Science student interested in web development, AI/ML
 - Problem Solving
 
 ## Goals
-To improve my development skills and grow through continuous learning.
+To improve my development skills, contribute to meaningful projects and grow through continuous learning.
 
 ✨ Learning, building, and growing every day.
